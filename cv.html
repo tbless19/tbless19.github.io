@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prince Tawiah — Curriculum Vitae</title>
+<style>
+  :root { --ink:#1a1a1a; --muted:#555; --rule:#c9c9c9; --accent:#7a1f1f; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:#f4f3ef; color:var(--ink);
+         font-family: Arial, "Liberation Sans", Helvetica, sans-serif; font-size:15px; line-height:1.45; }
+  .page { max-width:820px; margin:32px auto; background:#fff; padding:48px 56px; box-shadow:0 1px 4px rgba(0,0,0,.08); }
+  header { text-align:center; margin-bottom:14px; }
+  h1 { font-size:28px; margin:0 0 6px; letter-spacing:.5px; }
+  .contact { color:var(--muted); font-size:14px; }
+  .contact a { color:inherit; }
+  .dl { display:inline-block; margin-top:10px; font-size:13px; color:#fff; background:var(--accent);
+        padding:6px 14px; border-radius:4px; text-decoration:none; }
+  h2 { font-size:15px; text-transform:uppercase; letter-spacing:1px; color:var(--accent);
+       border-bottom:1px solid var(--rule); padding-bottom:3px; margin:22px 0 10px; }
+  .entry { margin-bottom:12px; break-inside:avoid; }
+  .row { display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+  .title { font-weight:bold; }
+  .org { font-style:italic; }
+  .date { color:var(--muted); white-space:nowrap; }
+  ul { margin:4px 0 0; padding-left:20px; }
+  li { margin:2px 0; }
+  p { margin:4px 0; }
+  .skills li { margin:3px 0; }
+  a { color:var(--accent); }
+  @media (max-width:600px) { .page { margin:0; padding:24px 18px; box-shadow:none; } body { font-size:14px; } }
+  @media print {
+    body { background:#fff; font-size:10.5pt; }
+    .page { margin:0; padding:0; box-shadow:none; max-width:none; }
+    .dl { display:none; }
+    h2 { margin:14px 0 6px; }
+    a { color:inherit; text-decoration:none; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+<header>
+  <h1>Prince Tawiah</h1>
+  <div class="contact">
+    Houghton, MI &nbsp;|&nbsp; (906) 299-4114 &nbsp;|&nbsp; <a href="mailto:ptawiah.st@gmail.com">ptawiah.st@gmail.com</a><br>
+    <a href="https://linkedin.com/in/ptawia3">linkedin.com/in/ptawia3</a> &nbsp;|&nbsp;
+    <a href="https://github.com/tbless19">github.com/tbless19</a> &nbsp;|&nbsp;
+    <a href="https://tbless19.github.io">tbless19.github.io</a>
+  </div>
+  <a class="dl" href="Prince_Tawiah_CV.pdf">Download PDF</a>
+</header>
+
+<h2>Research Interests</h2>
+<p>Energy and power modeling of AI and HPC workloads; applied machine learning for remote sensing and environmental monitoring; data-driven reliability and decision-making for autonomous UAV systems; AI for clinical decision support. My research draws on 4+ years operating and maintaining drone delivery systems at Zipline International in Ghana and Nigeria.</p>
+
+<h2>Education</h2>
+<div class="entry">
+  <div class="row"><span class="title">M.S. Data Science</span><span class="date">Jan 2025 – Dec 2026 (expected)</span></div>
+  <div class="row"><span class="org">Michigan Technological University, Houghton, MI</span><span>GPA 3.66</span></div>
+  <p><b>Coursework:</b> Machine Learning, Advanced Data Mining, Predictive Modeling, Statistical Programming and Analysis, Intro to Big Data Analytics, Introduction to Data Science, Info Systems Management and Data Analysis, Operations Management, Applied Computing in Python, Clinical Decision Support &amp; AI Modeling, Computer Security (in progress)</p>
+</div>
+<div class="entry">
+  <div class="row"><span class="title">B.Sc. Telecommunication Engineering</span><span class="date">2014 – 2018</span></div>
+  <div class="org">Kwame Nkrumah University of Science and Technology (KNUST), Kumasi, Ghana</div>
+</div>
+
+<h2>Research Experience</h2>
+<div class="entry">
+  <div class="row"><span class="title">Research Assistant</span><span class="date">Feb 2026 – Present</span></div>
+  <div class="org">Michigan Technological University, Houghton, MI</div>
+  <ul>
+    <li>Model AI workload energy consumption on the Marconi100 (M100) HPC cluster using a linear GPU power model with an idle fraction, calibrated by maximum likelihood estimation.</li>
+    <li>Build stage-aware utilization waveforms for training, fine-tuning and inference, and replay SLURM job traces to simulate fleet power.</li>
+    <li>Derive job-level energy from ExaData Parquet telemetry (ipmi_pub, logics_pub) via trapezoidal integration, validated against Ganglia data.</li>
+    <li>Co-author a methodology paper on GPU fleet power modeling covering PUE, GPU TDP and grid impact.</li>
+  </ul>
+</div>
+
+<h2>Projects</h2>
+<div class="entry"><span class="title">MLB Batting Average Prediction (academic paper)</span> — Benchmarked 11 machine learning models to predict player batting averages.</div>
+<div class="entry"><span class="title">Galamsey Detection from Satellite Imagery</span> — Image classifier to detect illegal gold mining sites in Ghana; rebuilding the dataset with standardized-resolution imagery.</div>
+<div class="entry"><span class="title">Transfer Learning Comparative Study (group project)</span> — Compared VGG16, ResNet50 and DenseNet for image classification.</div>
+<div class="entry"><span class="title">Clinical Decision Support System (SAT 5141, in progress)</span> — Course research project on AI modeling for clinical decision support, due December 2026.</div>
+<div class="entry"><span class="title">Expenditure Tracker</span> — Personal finance app with a SQLite database, OCR receipt extraction (pytesseract + regex), a Tkinter GUI, embedded Matplotlib spending charts and CSV export.</div>
+<div class="entry"><span class="title">Airport International School Website (k-ais.org)</span> — Built and hosted the school's website on AWS; code on <a href="https://github.com/tbless19/ais-gh-website">GitHub</a>.</div>
+
+<h2>Professional Experience</h2>
+<div class="entry">
+  <div class="row"><span class="title">Maintenance Technician</span><span class="date">2020 – Jan 2025</span></div>
+  <div class="org">Zipline International Inc., Mpanya, Ashanti, Ghana</div>
+  <ul>
+    <li>Maintained and troubleshot UAV launch and recovery, battery charging, power, network and ground control systems at a distribution center serving 300+ health facilities; kept monthly UAV uptime above 98%.</li>
+    <li>Self-initiated SQL and Mode BI dashboards for maintenance and inventory KPIs, used across Zipline sites in 7 countries (10.8K+ views from 251 users).</li>
+    <li>Analyzed UAV flight metadata in Databricks to detect maintenance problems early and study flight characteristics.</li>
+    <li>Supervised a team of 10 flight technicians; worked with engineering teams to test fixes, and my feedback changed how operations and systems ran.</li>
+    <li>Maintained site electrical infrastructure (UPS, generators, ATS transfer testing) under strict LOTO safety procedures.</li>
+    <li>Contributed to $70K+ in cost savings through process and maintenance improvements.</li>
+  </ul>
+</div>
+<div class="entry">
+  <div class="row"><span class="title">Interim Operations Manager</span><span class="date">Jan 2022 – Dec 2024 (rotational cover)</span></div>
+  <div class="org">Zipline International Inc., Ghana</div>
+  <ul>
+    <li>Led daily distribution center operations during manager absences, managing a team of 10 flight technicians.</li>
+    <li>Coordinated launches, recoveries, mission monitoring and weather calls; communicated with ATC and the air force; mentored new operators.</li>
+  </ul>
+</div>
+<div class="entry">
+  <div class="row"><span class="title">Systems Installation and Inventory (Nigeria deployment)</span><span class="date">Jan 2022 – Oct 2022</span></div>
+  <div class="org">Zipline International Inc., Nigeria</div>
+  <ul>
+    <li>Cross River State: managed inventory and UAV battery charging systems.</li>
+    <li>Kaduna State: installed battery charging systems during site bring-up.</li>
+  </ul>
+</div>
+<div class="entry">
+  <div class="row"><span class="title">Intern Engineer</span><span class="date">Jul 2017 – Aug 2017</span></div>
+  <div class="org">Ghana Grid Company Ltd. (GRIDCo), Tema, Ghana</div>
+  <ul><li>Traced fiber optic cable with an OTDR and monitored network performance with statistical reporting.</li></ul>
+</div>
+
+<h2>Skills</h2>
+<ul class="skills">
+  <li><b>Programming and ML:</b> Python, SQL, TensorFlow/Keras, scikit-learn, XGBoost, pandas, Matplotlib, Jupyter</li>
+  <li><b>Data platforms and BI:</b> Databricks, Snowflake, BigQuery, Mode BI, Excel, Google Workspace, Microsoft Office</li>
+  <li><b>Research and HPC data:</b> SLURM job traces, Ganglia/IPMI telemetry, Parquet pipelines, MLE model calibration, LaTeX</li>
+  <li><b>Web and tools:</b> HTML/CSS/JavaScript, GitHub Pages, AWS static hosting, Git, Jira</li>
+  <li><b>Languages:</b> English, Twi, Dangme</li>
+</ul>
+
+<h2>Awards</h2>
+<ul>
+  <li>Best Flight Operator, Zipline Ghana (2023)</li>
+  <li>Customer Obsession and Servant Leadership Award, Zipline Mpanya - Ghana (2022)</li>
+</ul>
+</div>
+</body>
+</html>
