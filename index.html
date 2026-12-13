@@ -49,7 +49,7 @@
   <section class="sec wrap" id="what">
     <header class="sec-head"><p class="kicker">01 · What I do</p><h2>Three skill sets, one person.</h2><p>I’m most useful where hardware, operations, and data meet: keeping systems up, finding why they fail, and turning the numbers into decisions.</p></header>
     <div class="caps">
-      <article class="cap rv"><span class="n">01</span><h3>Data &amp; analytics</h3><p>SQL, Python, and Spark pipelines; dashboards people actually use; machine learning from computer vision to risk prediction.</p><ul><li>20+ Mode dashboards on Snowflake and Databricks</li><li>Distributed ML on a 10-node Spark cluster</li><li>GPU and facility power modeling research</li></ul></article>
+      <article class="cap rv"><span class="n">01</span><h3>Data &amp; analytics</h3><p>SQL, Python, and Spark pipelines; dashboards people actually use; machine learning from computer vision to clinical risk prediction.</p><ul><li>20+ Mode dashboards on Snowflake and Databricks</li><li>Clinical decision support: ECG screening models tested on external data</li><li>Distributed ML on a 10-node Spark cluster</li><li>GPU and facility power modeling research</li></ul></article>
       <article class="cap rv"><span class="n">02</span><h3>Systems &amp; field engineering</h3><p>Hands-on maintenance and troubleshooting across power, networking, communications, battery charging, and control systems.</p><ul><li>Faults traced across hardware, software, and site infrastructure</li><li>Fixes tested with engineering teams</li><li>Multi-site installs brought to go-live in Nigeria</li></ul></article>
       <article class="cap rv"><span class="n">03</span><h3>Operations &amp; leadership</h3><p>Running daily operations under real constraints, leading technicians, and building the processes that keep work safe.</p><ul><li>Interim operations manager</li><li>Incident investigations and SOP changes</li><li>Lockout/tagout and Jira triage workflows</li></ul></article>
     </div>
@@ -59,7 +59,8 @@
     <div class="wrap">
       <header class="sec-head"><p class="kicker">02 · Experience</p><h2>Where I’ve done it.</h2></header>
       <div class="logbook" role="list">
-        <div class="entry rv" role="listitem"><span class="when">Expected Dec 2026</span><div><h3>M.S. Data Science <small>Michigan Technological University</small></h3><p>Graduate research on AI data center power demand: modeling GPU and CPU utilization and validating it against measured facility power.</p></div></div>
+        <div class="entry rv" role="listitem"><span class="when">Expected Dec 2026</span><div><h3>M.S. Data Science <small>Michigan Technological University</small></h3><p>Research Assistant (Feb 2026 – present) working on AI data center power demand: modeling GPU and CPU utilization and validating it against measured facility power. Coursework projects include clinical decision support for atrial fibrillation screening.</p></div></div>
+        <div class="entry rv" role="listitem"><span class="when">Nov 2026</span><div><h3>Drone Data for Environmental Sensing <small>Workshop · Michigan Tech NRT DataSENSE</small></h3><p>Hands-on workshop on drone sensors, mission planning, and pipelines from aerial imagery to maps and models. Planned survey missions in QGroundControl.</p></div></div>
         <div class="org rv"><span>Zipline · medical drone delivery</span><span>Ghana &amp; Nigeria · 2019–2025</span></div>
         <div class="entry rv" role="listitem"><span class="when">Dec 2019 – Jan 2025</span><div><h3>Maintenance Technician <small>Systems &amp; fleet</small></h3><p>Maintained launch and recovery systems, battery charging, power, network and communications, ground control stations, and the aircraft fleet: &gt;98% monthly uptime and 0% maintenance-related retirements. Supervised and mentored flight technicians.</p></div></div>
         <div class="entry rv" role="listitem"><span class="when">Ghana</span><div><h3>Flight Operator <small>Operations</small></h3><p>Launches, recoveries, mission monitoring, weather go/no-go calls, and coordination with air traffic control and the Ghana Air Force. Mentored new operators. Best Flight Operator, 2023.</p></div></div>
@@ -75,6 +76,7 @@
   <section class="sec wrap" id="work">
     <header class="sec-head"><p class="kicker">03 · Projects</p><h2>Selected work.</h2></header>
     <div class="cards">
+      <a class="card rv" href="https://github.com/tbless19/af-referral-screening" target="_blank" rel="noreferrer"><span class="tag">Clinical ML</span><h3>AF screening from single-lead ECG</h3><p>Five models deciding who gets referred to cardiology from one wearable-style ECG. Trained on PTB-XL (21,610 ECGs) and tested on handheld recordings from PhysioNet/CinC 2017 without retraining. A gradient boosting + CNN ensemble reached 0.97 external AUROC. Recalibrating its threshold restored 90% sensitivity and cut false referrals to 69 per 1,000 screened.</p><span class="go">Repository ↗</span></a>
       <a class="card rv" target="_blank" rel="noreferrer"><span class="tag">Research</span><h3>AI data center power model</h3><p>Marconi100 telemetry replayed through a stage-aware GPU power model and validated against measured facility power.</p></a>
       <a class="card rv" href="https://github.com/tbless19/galamsey-cnn-classifier" target="_blank" rel="noreferrer"><span class="tag">Computer vision</span><h3>Galamsey classifier</h3><p>Leakage-safe CNN detecting illegal gold mining in satellite imagery: 96.7% test accuracy, about 0.99 ROC-AUC.</p><span class="go">Repository ↗</span></a>
       <a class="card rv" href="https://github.com/tbless19/CVD_-Risk_Prediction_Analysis" target="_blank" rel="noreferrer"><span class="tag">Apache Spark</span><h3>Cardiovascular risk prediction</h3><p>Five distributed ML pipelines on a 10-node Spark cluster, up to 5× faster than single-node.</p><span class="go">Repository ↗</span></a>
@@ -87,8 +89,8 @@
         <p class="kicker">04 · Skills &amp; education</p>
         <h2>Toolkit.</h2>
         <div class="skill-groups">
-          <div><h3>Data</h3><ul class="chips"><li>Python</li><li>SQL</li><li>R</li><li>Spark</li><li>Snowflake</li><li>Databricks</li><li>BigQuery</li><li>TensorFlow</li><li>scikit-learn</li><li>Mode</li><li>Power BI</li></ul></div>
-          <div><h3>Engineering &amp; operations</h3><ul class="chips"><li>Electrical &amp; power systems</li><li>Networking &amp; comms</li><li>Troubleshooting</li><li>Preventive maintenance</li><li>Lockout/tagout</li><li>Jira</li><li>SOPs &amp; incident review</li></ul></div>
+          <div><h3>Data</h3><ul class="chips"><li>Python</li><li>SQL</li><li>R</li><li>Spark</li><li>Snowflake</li><li>Databricks</li><li>BigQuery</li><li>TensorFlow</li><li>PyTorch</li><li>scikit-learn</li><li>Mode</li><li>Power BI</li></ul></div>
+          <div><h3>Engineering &amp; operations</h3><ul class="chips"><li>Electrical &amp; power systems</li><li>Networking &amp; comms</li><li>UAV ops &amp; QGroundControl</li><li>Troubleshooting</li><li>Preventive maintenance</li><li>Lockout/tagout</li><li>Jira</li><li>SOPs &amp; incident review</li></ul></div>
         </div>
       </div>
       <div class="edu">
