@@ -135,9 +135,8 @@
   /* resume preview */
   (function(){
     var cv=document.getElementById('cv'); if(!cv) return;
-    var files={data:{pdf:'assets/Prince_Tawiah_Resume_Data.pdf',img:'assets/resume_data.webp',name:'Prince_Tawiah_Resume_Data.pdf',label:'data'},
-               engineering:{pdf:'assets/Prince_Tawiah_Resume_Engineering.pdf',img:'assets/resume_engineering.webp',name:'Prince_Tawiah_Resume_Engineering.pdf',label:'engineering'}};
-    var img=document.getElementById('cv-img'), open_=document.getElementById('cv-open'), dl=document.getElementById('cv-dl'), msg=document.getElementById('cv-msg'), cur='data', last=null;
+    var files={resume:{pdf:'assets/Prince_Tawiah_Resume.pdf',img:'assets/resume.webp',name:'Prince_Tawiah_Resume.pdf',label:'general'}};
+    var img=document.getElementById('cv-img'), open_=document.getElementById('cv-open'), dl=document.getElementById('cv-dl'), msg=document.getElementById('cv-msg'), cur='resume', last=null;
     var tabs=[].slice.call(cv.querySelectorAll('[data-cv-tab]'));
     var dlNs=null, inViewer=!!(window.claude && window.claude.use);
     var dlP=null; if(inViewer){ open_.hidden=true; try{ dlP=Promise.resolve(window.claude.use('downloads')).catch(function(){return null}); }catch(e){ dlP=Promise.resolve(null); } }
